@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grades System</title>
+
+    <style>
+        input,
+        .field {
+            display: flex;
+            border: 2.5px solid slategray;
+            border-radius: 20px;
+            display: block;
+            padding: 20px 35px;
+            font-size: 27px;
+            height: 40px;
+            width: 280px;
+        }
+
+        p,
+        span,
+        h1,
+        label {
+            font-size: 24px;
+            text-align: left;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(64, 77, 89);
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 20px;
+            margin-top: 30px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+        }
+
+        button:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        .content {
+            display: flex;
+            gap: 300px;
+            justify-content: center;
+            margin-top: 16px;
+        }
+
+        .overall {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .results {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+
+        }
+
+        .icon {
+            font-size: 50px;
+        }
+
+        .labels {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        input {
+            margin-top: 8px;
+        }
+
+        .noicon {
+            margin-top: -30px;
+        }
+
+        a:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        a {
+            margin-top: -300px;
+            font-size: 20px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+        }
+        #symbol {
+            display: flex;
+            font-size: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+    <script>
+
+        function display() {
+            let name = document.getElementById("sName").value;
+            let score = Number(document.getElementById("sScore").value);
+            let grade;
+            let icon;
+            if (score <= 100 && score >= 90) {
+                grade = "A - Excellent";
+                icon = "🤩";
+            } else if (score <= 100 && score >= 80) {
+                grade = "B - Good";
+                icon = "🤩";
+            } else if (score <= 100 && score >= 70) {
+                grade = "C - Average";
+                icon = "😌";
+            } else if (score <= 100 && score >= 60) {
+                grade = "D - Below Average";
+                icon = "😌";
+            } else if (score <= 100 && score >= 0) {
+                grade = "F - Falling";
+                icon = "😓";
+            } else {
+                grade = "---";
+                icon = "🤔";
+                score = "---"
+            }
+
+            document.getElementById("name").innerText = name;
+            document.getElementById("score").innerText = `${score} / 100`;
+            document.getElementById("grade").innerText = grade;
+            document.getElementById("symbol").innerText = icon;
+        }
+    </script>
+</head>
+
+<body>
+    <section class="overall">
+        <article class="content">
+            <div class="input">
+                <p class="icon">&#127891;</p>
+                <div class="labels">
+                    <label style="font-size: 18px;">Student Name:
+                        <input type="text" id="sName">
+                    </label>
+                    <label style="font-size: 18px;">Score (0-100):
+                        <input id="sScore" type="number">
+                    </label>
+                </div>
+
+                <button onclick="display()">Calculate Grade</button>
+            </div>
+            <div class="results">
+                <p class="icon">&#128203</p>
+                <div class="noicon">
+                    <P class="field" style="font-size: 21px;">Student: <span id="name" style="font-size: 18px;"></span></P>
+                    <p class="field" style="font-size: 21px;">Score: <span id="score" style="font-size: 18px;"></span></p>
+                    <p class="field" style="font-size: 21px;">Grade: <span id="grade" style="font-size: 18px;"></span></p>
+                   <span id="symbol" style="font-size: 41px;" class="field"></span>
+                </div>
+
+            </div>
+        </article>
+
+        <a href="index.html"><img alt="Home Icon" width="70"
+                src="https://static.vecteezy.com/system/resources/previews/041/308/534/non_2x/blue-color-house-icon-homepage-sign-isolated-on-transparent-background-free-png.png"></a>
+    </section>
+
+
+</body>
+
+</html>

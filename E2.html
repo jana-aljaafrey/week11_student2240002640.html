@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2</title>
+    <script>
+        function check() {
+            let name = document.getElementById("userName").value;
+            let password = document.getElementById("password").value;
+
+            if (name == "admin" && password == "1234") {
+                document.getElementById("result").innerText = "Access Granted"
+            } else {
+                document.getElementById("result").innerText = "Access Denied"
+            }
+
+        }
+    </script>
+    <style>
+        input {
+            border: 2.5px solid slategray;
+            border-radius: 20px;
+            display: block;
+            padding: 20px 35px;
+            font-size: 27px;
+            margin-top: 10px;
+        }
+
+        p,
+        span,
+        h1,
+        label {
+            font-size: 24px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(64, 77, 89);
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 20px;
+            margin-top: 22px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+
+        }
+
+        button:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+            gap: 40px;
+        }
+
+        a:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        a {
+            margin-top: -20px;
+            font-size: 20px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+        }
+    </style>
+</head>
+
+<body>
+    <section class="content">
+        <h1>Login</h1>
+        <label> UserName:
+            <input type="text" id="userName" placeholder="user_name123">
+        </label>
+        <label>Password:
+            <input type="text" id="password" placeholder="******">
+        </label>
+        <button type="submit" onclick="check()">Submit</button>
+        <span style="width: 200px; height: 40px;" id="result"></span>
+        <a href="index.html"><img alt="Home Icon" width="70"
+                src="https://static.vecteezy.com/system/resources/previews/041/308/534/non_2x/blue-color-house-icon-homepage-sign-isolated-on-transparent-background-free-png.png"></a>
+    </section>
+
+
+
+
+</body>
+
+</html>

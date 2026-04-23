@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3</title>
+    <script>
+        function convert() {
+            let number = Number(document.getElementById("num").value);
+            switch (number) {
+                case 1:
+                case 12:
+                case 2:
+                    document.getElementById("result").innerText = "The Season is: Winter";
+                    break;
+                case 3:
+                case 4:
+                case 5:
+                    document.getElementById("result").innerText = "The Season is: Spring";
+                    break;
+                case 6:
+                case 7:
+                case 8:
+                    document.getElementById("result").innerText = "The Season is: Summer";
+                    break;
+                case 9:
+                case 10:
+                case 11:
+                    document.getElementById("result").innerText = "The Season is: Fall";
+                    break;
+                default:
+                    document.getElementById("result").innerText = "Please Enter a number between 1-12";
+                    break;
+            }
+        }
+    </script>
+
+    <style>
+        input {
+            border: 2.5px solid slategray;
+            border-radius: 20px;
+            display: block;
+            padding: 20px 35px;
+            font-size: 27px;
+        }
+
+        p,
+        span,
+        h1 {
+            font-size: 24px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(64, 77, 89);
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 20px;
+            margin-top: 30px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+        }
+
+        button:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 90px;
+            gap: 20px;
+        }
+
+        .part2 {
+            border: 2.5px solid slategray;
+            border-radius: 20px;
+            margin-top: 20px;
+            height: 140px;
+            width: 600px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        a:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        a {
+            font-size: 20px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+        }
+    </style>
+</head>
+
+<body>
+    <section class="content">
+        <h1>Check The Season By Month Number</h1>
+
+        <input type="number" id="num" placeholder="1-12">
+        <button type="submit" onclick="convert()">Check</button>
+
+        <div class="part2">
+            <p class="inside">Result:</p>
+            <span id="result">...</span>
+        </div>
+        <a href="index.html"><img alt="Home Icon" width="70"
+                src="https://static.vecteezy.com/system/resources/previews/041/308/534/non_2x/blue-color-house-icon-homepage-sign-isolated-on-transparent-background-free-png.png"></a>
+    </section>
+
+</body>
+
+</html>

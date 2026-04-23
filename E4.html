@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4</title>
+    <script>
+        function check() {
+            let number =document.getElementById("num").value;
+
+            if (number > 100 || number < 0) {
+                document.getElementById("grade").innerText = "Please Enter a Number 0-100";
+                document.getElementById("describtion").innerText = "";
+                return;
+            }
+
+            if (number <= 100 && number >= 90) {
+                document.getElementById("grade").innerText = "Letter Grage: A";
+                document.getElementById("describtion").innerText = "Describtion: Excellent";
+            } else if (number <= 100 && number >= 80) {
+                document.getElementById("grade").innerText = "Letter Grage: B";
+                document.getElementById("describtion").innerText = "Describtion: Good";
+            } else if (number <= 100 && number >= 70) {
+                document.getElementById("grade").innerText = "Letter Grage: C";
+                document.getElementById("describtion").innerText = "Describtion: Average";
+            } else if (number <= 100 && number >= 60) {
+                document.getElementById("grade").innerText = "Letter Grage: D";
+                document.getElementById("describtion").innerText = "Describtion: Below Avarage";
+            } else {
+                document.getElementById("grade").innerText = "Letter Grage: F";
+                document.getElementById("describtion").innerText = "Describtion: Falling";
+            }
+        }
+    </script>
+    <style>
+        input {
+            border: 2.5px solid slategray;
+            border-radius: 20px;
+            display: block;
+            padding: 20px 35px;
+            font-size: 27px;
+        }
+
+        p,
+        span,
+        h1 {
+            font-size: 24px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(64, 77, 89);
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 20px;
+            margin-top: 30px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+        }
+
+        button:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 90px;
+            gap: 20px;
+        }
+
+        .part2 {
+            border: 2.5px solid slategray;
+            border-radius: 20px;
+            margin-top: 20px;
+            height: 140px;
+            width: 600px;
+            display: flex;
+            flex-direction: column;
+            align-content: center;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        a:hover {
+            background-color: rgb(210, 221, 231);
+            transform: scale(1.03);
+            transition: 0.1s;
+        }
+
+        a {
+            font-size: 20px;
+            border-radius: 20px;
+            border: 2.5px solid slategray;
+            color: rgb(64, 77, 89);
+            background-color: rgb(214, 221, 228);
+        }
+    </style>
+</head>
+
+<body>
+    <section class="content">
+        <h1>Check Your Grade</h1>
+
+        <input type="number" id="num" placeholder="Enter a number">
+        <button type="submit" onclick="check()">Check</button>
+
+        <div class="part2">
+            <span id="grade"></span>
+            <span id="describtion"></span>
+        </div>
+        <a href="index.html"><img alt="Home Icon" width="70"
+                src="https://static.vecteezy.com/system/resources/previews/041/308/534/non_2x/blue-color-house-icon-homepage-sign-isolated-on-transparent-background-free-png.png"></a>
+    </section>
+</body>
+
+</html>
