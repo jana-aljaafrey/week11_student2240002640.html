@@ -16,7 +16,7 @@
             padding: 20px 35px;
             font-size: 27px;
             height: 40px;
-            width: 280px;
+            width: 325px;
         }
 
         p,
@@ -97,6 +97,7 @@
             color: rgb(64, 77, 89);
             background-color: rgb(214, 221, 228);
         }
+
         #symbol {
             display: flex;
             font-size: 30px;
@@ -114,22 +115,34 @@
             if (score <= 100 && score >= 90) {
                 grade = "A - Excellent";
                 icon = "🤩";
+                document.getElementById("alert").innerText = "";
             } else if (score <= 100 && score >= 80) {
                 grade = "B - Good";
                 icon = "🤩";
+                document.getElementById("alert").innerText = "";
             } else if (score <= 100 && score >= 70) {
                 grade = "C - Average";
                 icon = "😌";
+                document.getElementById("alert").innerText = "";
             } else if (score <= 100 && score >= 60) {
                 grade = "D - Below Average";
                 icon = "😌";
+                document.getElementById("alert").innerText = "";
             } else if (score <= 100 && score >= 0) {
                 grade = "F - Falling";
                 icon = "😓";
+                document.getElementById("alert").innerText = "";
             } else {
-                grade = "---";
-                icon = "🤔";
-                score = "---"
+                document.getElementById("alert").innerText = "Please Enter A Number 100-0";
+                document.getElementById("name").innerText = "";
+                document.getElementById("score").innerText = "";
+                document.getElementById("grade").innerText = "";
+                document.getElementById("symbol").innerText = "";
+                return;
+                // grade = "Please Enter A Number 100-0 ";
+                // icon = "🤔";
+                // score = "Please Enter A Number 100-0 "
+                // document.getElementById("score").innerText = `${score} / 100`;
             }
 
             document.getElementById("name").innerText = name;
@@ -153,16 +166,22 @@
                         <input id="sScore" type="number">
                     </label>
                 </div>
+                <div style="display: flex; flex-direction: column;">
+                    <button onclick="display()">Calculate Grade</button>
+                    <span id="alert" style="margin-top: 30px;"></span>
+                </div>
 
-                <button onclick="display()">Calculate Grade</button>
             </div>
             <div class="results">
                 <p class="icon">&#128203</p>
                 <div class="noicon">
-                    <P class="field" style="font-size: 21px;">Student: <span id="name" style="font-size: 18px;"></span></P>
-                    <p class="field" style="font-size: 21px;">Score: <span id="score" style="font-size: 18px;"></span></p>
-                    <p class="field" style="font-size: 21px;">Grade: <span id="grade" style="font-size: 18px;"></span></p>
-                   <span id="symbol" style="font-size: 41px;" class="field"></span>
+                    <P class="field" style="font-size: 21px;">Student: <span id="name" style="font-size: 18px;"></span>
+                    </P>
+                    <p class="field" style="font-size: 21px;">Score: <span id="score" style="font-size: 18px;"></span>
+                    </p>
+                    <p class="field" style="font-size: 21px;">Grade: <span id="grade" style="font-size: 18px;"></span>
+                    </p>
+                    <span id="symbol" style="font-size: 41px;" class="field"></span>
                 </div>
 
             </div>
